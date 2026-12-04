@@ -1,5 +1,5 @@
 ---
-classification: Book
+classification: Chapter
 author: "Massey, Douglas S. "
 pubDate: "2007"
 citation: "Massey, Douglas S. 2008. “The Political Economy of Migration in an
