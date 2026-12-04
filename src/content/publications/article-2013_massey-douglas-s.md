@@ -2,11 +2,10 @@
 classification: Article
 author: "Massey, Douglas S. "
 pubDate: "2013"
-citation: >
-  "Why Migrate? Theorizing Undocumented Migration." In Lois Ann Lorentzen (Ed.),
-  Hidden Lives and Human Rights in the United States: Undestanding the
-  Constroversies and Tragedies of Undocumented Immigration (pp. 175-205).  Santa
-  Barbara, California: Praeger, 2014.
+citation: "Massey, Douglas S. 2014. “Why Migrate? Theorizing Undocumented
+  Migration.” In Hidden Lives and Human Rights in the United States:
+  Understanding the Controversies and Tragedies of Undocumented Immigration,
+  edited by Lois Ann Lorentzen, 175–205. Santa Barbara, CA: Praeger."
 tags:
   - MMP
 ---
