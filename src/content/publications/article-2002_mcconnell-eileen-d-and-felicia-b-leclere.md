@@ -2,8 +2,12 @@
 classification: Article
 author: McConnell, Eileen D. and Felicia B. Leclere
 pubDate: "2002"
-citation: >2
-   "Selection, Context, or Both? The English Fluency of Mexican Immigrants in the American Midwest and Southwest." Population Research and Policy Review 21(3):179-204.
+citation: >
+  Flores-Yeffal, Nadia Y. 2019. “English Proficiency and Trust Networks among
+  Undocumented Mexican Migrants.” The ANNALS of the American Academy of
+  Political and Social Science 684 (1): 105–119.
+  https://doi.org/10.1177/0002716219855024.
+url: https://doi.org/10.1177/0002716219855024.
 tags:
   - MMP
 ---
