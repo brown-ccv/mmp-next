@@ -1,9 +1,9 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: "McConnell, Eileen D. "
 pubDate: "2008"
-citation: McConnell, Eileen D. "The U.S. Destinatios of Contemporary Mexican
-  Immigrants." International Migration Review, vol. 42 no. 4 (2008):767-802.
+citation: "McConnell, Eileen Diaz. 2008. “The U.S. Destinations of Contemporary
+  Mexican Immigrants.” International Migration Review 42 (4): 767–802"
+tags:
+  - MMP
 ---
