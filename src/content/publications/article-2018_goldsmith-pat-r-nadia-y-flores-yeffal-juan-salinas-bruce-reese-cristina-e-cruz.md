@@ -3,10 +3,10 @@ classification: Article
 author: Lessem, Rebecca
 pubDate: "2018"
 citation: >
-  Lessem, Rebecca"Mexico-US immigration: Effects of Wages and Border
-  Enforcemnet," Review of Economic Studies, 85.4 (2018):2353 - 2388.
-  https://doi.org/10.1093/restud/rdx078
-url: https://doi.org/10.1093/restud/rdx078
+  Lessem, Rebecca. 2018. “Mexico–US Immigration: Effects of Wages and Border
+  Enforcement.” Review of Economic Studies 85 (4): 2353–2388.
+  https://www.jstor.org/stable/26543967
+url: https://www.jstor.org/stable/26543967
 tags:
   - MMP
 ---
