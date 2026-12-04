@@ -3,8 +3,9 @@ classification: Article
 author: Sana, Mariano and Chiung-Yin Hu
 pubDate: "2006"
 citation: >
-  "Is International Migration a Substitute for Social Security?." Well-being and
-  Social Policy vol. 2 no. 2 (2006):27-48.
+  Amuedo-Dorantes, Catalina, and Susan Pozo. 2007. “Do Remittances Decay with
+  Immigrants’ Foreign Residencies? Evidence from Mexican Immigrants.” Well-Being
+  and Social Policy 2 (2).
 tags:
   - MMP
 ---
