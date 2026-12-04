@@ -2,9 +2,9 @@
 classification: Dissertation
 author: "Phillips, Julie A. "
 pubDate: "1998"
-citation: Phillips, Julie A. "Three Essays Examining Causes and Consequences of
-  Two Urban Social Challenges." PhD. Dissertation in Demography and Regional
-  Science, University of Pennsylvania.
+citation: Phillips, Julie A. 2002. “Three Essays Examining Causes and
+  Consequences of Two Urban Social Challenges.” PhD diss., University of
+  Pennsylvania.
 tags:
   - MMP
 ---
