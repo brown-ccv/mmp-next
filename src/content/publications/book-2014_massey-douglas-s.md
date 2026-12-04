@@ -1,5 +1,5 @@
 ---
-classification: Book
+classification: Chapter
 author: "Massey, Douglas S. "
 pubDate: "2014"
 citation: >
