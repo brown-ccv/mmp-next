@@ -18,6 +18,16 @@ The process of selecting communities for the MMP has traditionally relied on ant
 
 The Mesoamerican Migration Project has a particular focus on the potential impacts of violence, and weather events and climate change, on U.S. migration. The criteria for selecting locations in Mexico and Central America for inclusion in the study also includes the risk of drought and the level of violence at the municipal level. The overall objective is to build a sample of locations that is generally representative of the respective national populations, and to allow comparisons of migration behavior across communities of different sizes, levels of development, exposure to climate change, and violence.
 
+## Geographic Expansion: From Mexico to Mesoamerica
+
+Building on more than four decades of research on Mexican migration to the United States, the Mesoamerican Migration Project (MMP) expands its geographic scope to include Guatemala, Honduras, and El Salvador.
+
+This new phase aims to strengthen the comparative understanding of migration dynamics across Mesoamerica, examining the relationships between migration, socioeconomic conditions, environmental change, violence, health, and household well-being.
+
+The expanded study maintains the core methodological approach of the MMP ethnosurvey while incorporating adaptations to reflect the social, economic, demographic, and institutional contexts of each country.
+
+Research activities are developed in collaboration with local academic institutions and research teams, promoting methodological consistency, cross-national comparability, and the development of local research capacities.
+
 ## Sample Design
 
 Once a location is selected, senior members of the MMP team visit the location and meet with local authorities and community leaders to secure permission and support to conduct field work. Field work in a location begins with the construction of a sampling frame. In rural communities and towns, the sampling frame includes the entire community. In cities, a limited area corresponding to one or more neighborhoods is included (with a least 1,200 dwellings). Construction of the sampling frame is based on a street-by-street enumeration of all residential dwellings. In towns and urban areas random samples of typically 200 dwellings are drawn. In rural municipalities, more than one rural community may be enumerated and sampled in addition to the primary town to provide a sample that is broadly representative of the municipality.
@@ -56,13 +66,3 @@ After the ethnosurvey questionnaires are completed and revised, data are entered
 The MMP database provides community- and sample-specific weights. For each community, there is a single weight for all households in the home country sample and another weight for all households in the US sample.
 
 When working with pooled data from multiple communities, these weights provide the option to adjust estimates to account for the relative sizes of the sampling frames. The decision to use the weights should be based on the goal of the analysis.
-
-## Geographic Expansion: From Mexico to Mesoamerica
-
-Building on more than four decades of research on Mexican migration to the United States, the Mesoamerican Migration Project (MMP) expands its geographic scope to include Guatemala, Honduras, and El Salvador.
-
-This new phase aims to strengthen the comparative understanding of migration dynamics across Mesoamerica, examining the relationships between migration, socioeconomic conditions, environmental change, violence, health, and household well-being.
-
-The expanded study maintains the core methodological approach of the MMP ethnosurvey while incorporating adaptations to reflect the social, economic, demographic, and institutional contexts of each country.
-
-Research activities are developed in collaboration with local academic institutions and research teams, promoting methodological consistency, cross-national comparability, and the development of local research capacities.
