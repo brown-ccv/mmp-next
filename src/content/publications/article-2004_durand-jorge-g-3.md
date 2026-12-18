@@ -3,8 +3,9 @@ classification: Article
 author: Durand, Jorge G.
 pubDate: "2004"
 citation: >
-  "El Talibá Americá i la Verge de San Juan de los Lagos: Devoció Mariana en un
-  Context Protestant." Prevista d'Entologia de Catalunya vol. 24 (2004):56-63
+  Durand, J. (2004). El talibà americà i la Verge de San Juan de los Lagos:
+  Devoció mariana en un context protestant. Revista d’Etnologia de Catalunya,
+  24, 56–63.
 tags:
   - MMP
 ---
