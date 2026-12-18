@@ -3,7 +3,6 @@ title: Study Design
 tags:
   - MMP
 ---
-
 ## Study Design
 
 The data contained in the various MMP databases have been gathered using an approach that borrows from anthropological and sociological research methods. In particular, our study employs the Ethnosurvey approach, which combines the techniques of ethnographic fieldwork and representative survey sampling to gather qualitative as well as quantitative data. The two kinds of empirical data are compared throughout the study to yield results of greater validity than either ethnography or a sample survey could provide alone. This method was
@@ -57,3 +56,13 @@ After the ethnosurvey questionnaires are completed and revised, data are entered
 The MMP database provides community- and sample-specific weights. For each community, there is a single weight for all households in the home country sample and another weight for all households in the US sample.
 
 When working with pooled data from multiple communities, these weights provide the option to adjust estimates to account for the relative sizes of the sampling frames. The decision to use the weights should be based on the goal of the analysis.
+
+## Geographic Expansion: From Mexico to Mesoamerica
+
+Building on more than four decades of research on Mexican migration to the United States, the Mesoamerican Migration Project (MMP) expands its geographic scope to include Guatemala, Honduras, and El Salvador.
+
+This new phase aims to strengthen the comparative understanding of migration dynamics across Mesoamerica, examining the relationships between migration, socioeconomic conditions, environmental change, violence, health, and household well-being.
+
+The expanded study maintains the core methodological approach of the MMP ethnosurvey while incorporating adaptations to reflect the social, economic, demographic, and institutional contexts of each country.
+
+Research activities are developed in collaboration with local academic institutions and research teams, promoting methodological consistency, cross-national comparability, and the development of local research capacities.
