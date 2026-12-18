@@ -1,11 +1,10 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: "Bauer, Thomas, Gil S. Epstein, and Ira. N. Gang "
 pubDate: "2009"
 citation: >
-  Bauer, Thomas, Gil S. Epstein, and Ira. N. Gang "Measuring Ethnic Linkages
-  Among Migrants."  International Journal of Manpower, vol. 30 no.1/2
-  (2009):56-69.
+  Bauer, T., Epstein, G. S., & Gang, I. N. (2009). Measuring ethnic linkages
+  among migrants. International Journal of Manpower, 30(1/2), 56–69.
+tags:
+  - MMP
 ---
