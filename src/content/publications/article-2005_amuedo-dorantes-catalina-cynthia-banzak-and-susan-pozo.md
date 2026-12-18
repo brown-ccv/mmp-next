@@ -3,8 +3,9 @@ classification: Article
 author: "Amuedo-Dorantes, Catalina, Cynthia Banzak, and Susan Pozo "
 pubDate: "2005"
 citation: >
-  "On the Remitting Patterns of Immigrants: Ecidence from Mexican Survey Data."
-  Economic Review, vol. 90 no. 1 (2005): 37-58.
+  Amuedo-Dorantes, C., Bansak, C., & Pozo, S. (2005). On the remitting patterns
+  of immigrants: Evidence from Mexican survey data. Economic Review, 90(1),
+  37–58.
 tags:
   - MMP
 ---
