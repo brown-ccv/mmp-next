@@ -3,8 +3,9 @@ classification: Article
 author: Orrenius, Pia M.
 pubDate: "2001"
 citation: >
-  "Illegal Immigration and Enforcement along the U.S.-Mexico Border." Economic
-  and Financial Review 1st Quarter, pp.2-11.
+  Orrenius, P. M. (2001). Illegal immigration and enforcement along the
+  U.S.–Mexico border: An overview. Economic and Financial Review, 2001(Q1),
+  2–11.
 tags:
   - MMP
 ---
