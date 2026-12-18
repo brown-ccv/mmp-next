@@ -1,10 +1,10 @@
 ---
 classification: Article
-author: Angel, Jaqueline Lowe
+author: Henry Shelton Brown, Angel Jaqueline Lowe
 pubDate: "2016"
-citation: 'Angel, Jaqueline Lowe	"Mexican Immigrant Health: Health Insurance
-  Coverage Complications." Journal of Health Care for the Poor and Underserved,
-  August 2015, Volume 26, Issue 3, pp. 990-1004.'
+citation: "Brown, H. S., Wilson, K. J., & Angel, J. L. (2015). Mexican immigrant
+  health: Health insurance coverage implications. Journal of Health Care for the
+  Poor and Underserved, 26(3), 990–1004."
 url: https://muse.jhu.edu/article/590127
 tags:
   - MMP
