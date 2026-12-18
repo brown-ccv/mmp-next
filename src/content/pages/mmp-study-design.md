@@ -28,6 +28,8 @@ The expanded study maintains the core methodological approach of the MMP ethnosu
 
 Research activities are developed in collaboration with local academic institutions and research teams, promoting methodological consistency, cross-national comparability, and the development of local research capacities.
 
+![Map of central america](/public/images/mmp_new_map.png)
+
 ## Sample Design
 
 Once a location is selected, senior members of the MMP team visit the location and meet with local authorities and community leaders to secure permission and support to conduct field work. Field work in a location begins with the construction of a sampling frame. In rural communities and towns, the sampling frame includes the entire community. In cities, a limited area corresponding to one or more neighborhoods is included (with a least 1,200 dwellings). Construction of the sampling frame is based on a street-by-street enumeration of all residential dwellings. In towns and urban areas random samples of typically 200 dwellings are drawn. In rural municipalities, more than one rural community may be enumerated and sampled in addition to the primary town to provide a sample that is broadly representative of the municipality.
