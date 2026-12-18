@@ -24,7 +24,7 @@ Building on more than four decades of research on Mexican migration to the Unite
 
 The expanded study maintains the core methodological approach of the MMP ethnosurvey while incorporating adaptations to reflect the social, economic, demographic, and institutional contexts of each country. Research activities are developed in collaboration with local academic institutions and research teams, promoting methodological consistency, cross-national comparability, and the development of local research capacities.
 
-![Map of central america](/public/images/mmp_new_map.jpg)
+![Map of central america](/public/images/new_mmp_map.jpg)
 
 ## Sample Design
 
