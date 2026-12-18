@@ -2,10 +2,9 @@
 classification: Article
 author: Chalfin, Aaron
 pubDate: "2015"
-citation: 'Chalfin, Aaron. "The Long-Run Effect of Mexican Immigration on Crime
-  in U.S. Cities: Evidence from Variation in Mexican Fertility Rates." The
-  American Economic Review, vol. 105, n. 5, (2015): 220-225(6). DOI:
-  10.1257/aer.p20151043'
+citation: "Chalfin, A. (2015). The long-run effect of Mexican immigration on
+  crime in U.S. cities: Evidence from variation in Mexican fertility rates.
+  American Economic Review, 105(5), 220–225."
 tags:
   - MMP
 ---
