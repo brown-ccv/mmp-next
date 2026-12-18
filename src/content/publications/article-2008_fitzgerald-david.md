@@ -1,10 +1,10 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: Fitzgerald, David
 pubDate: "2008"
-citation: 'Fitzgerald, David "Colonies of the Little Motherland: Membership,
-  Space, and Time in Mexican Migrant Hometown Associations."  Comparative
-  Studies in Society and History, vol. 50 no. 1 (2008):145-169.'
+citation: "Fitzgerald, D. (2008). Colonies of the little motherland: Membership,
+  space, and time in Mexican migrant hometown associations. Comparative Studies
+  in Society and History, 50(1), 145–169."
+tags:
+  - MMP
 ---
