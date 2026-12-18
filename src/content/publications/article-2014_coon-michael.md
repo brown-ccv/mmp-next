@@ -1,9 +1,9 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: Coon, Michael
 pubDate: "2014"
-citation: Coon, Michael	"Financial Development and the End-Use of Mexican
-  Migrants' Remittances." IZA Journal of Labor and Development, 2014, 3:7
+citation: Coon, M. (2014). Financial development and the end-use of Mexican
+  migrants’ remittances. IZA Journal of Labor and Development, 3, 7.
+tags:
+  - MMP
 ---
