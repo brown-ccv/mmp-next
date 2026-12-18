@@ -1,11 +1,10 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: Coon, Michael
 pubDate: "2014"
 citation: >
-  "Walking ATMs: Do Crime Rates Affect Remittances of Mexican Migrants in the
-  US?" Eastern Economic Journal, 2014, advance online publication 10 March,
-  doi:10.1057/eej. 2014.12 (Print version forthcoming).
+  Coon, M. (2015). “Walking ATMs”: Do crime rates affect remittances of Mexican
+  migrants in the United States? Eastern Economic Journal, 41(1), 6–23.
+tags:
+  - MMP
 ---
