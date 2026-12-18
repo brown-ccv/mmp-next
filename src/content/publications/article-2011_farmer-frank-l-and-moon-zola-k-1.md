@@ -1,11 +1,11 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: Farmer, Frank L. and Moon, Zola K.
 pubDate: "2011"
 citation: >
-  Farmer, Frank L. and Moon, Zola K. "An Empirical Examination of
-  Characteristics of Mexican Migrants to Metropolitan and Nonmetropolitan Areas
-  of the United States.” Rural Sociology, vol. 74 no. 2 (2009):220-240.
+  Farmer, F. L., & Moon, Z. K. (2009). An empirical examination of
+  characteristics of Mexican migrants to metropolitan and nonmetropolitan areas
+  of the United States. Rural Sociology, 74(2), 220–240.
+tags:
+  - MMP
 ---
