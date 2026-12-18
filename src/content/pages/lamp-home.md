@@ -27,9 +27,9 @@ The surveys in Ecuador were made possible through a collaboration between the LA
 
 The ENIR Uruguay surveys were made possible through a collaboration between the LAMP and La Universidad de la República Uruguay with support from the Interamerican Development Bank and UNICEF. The ENIR Uruguay In 2018, LAMP started was made possible through a collaboration with Facultad de las Ciencias Sociales, Universidad de la Republica de Uruguay in Montevideo to study recent migration arriving to Montevideo from Venezuela, Peru, Cuba and Dominican Republic.
 
-The LAMP-ENIR surveys in Chile, Colombia and Costa Rica were made possible with support from the Interamerican Development Bank. 
+The LAMP-ENIR 2021 surveys in Chile, Colombia and Costa Rica were made possible with support from the Interamerican Development Bank and the data can be downloaded from the following [website](https://mmp-lamp.colmex.mx/). 
 
-Data from Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Nicaragua, Paraguay, Peru, Puerto Rico, and the ENIR Uruguay and LAMP-ENIR surveys are available, and can be downloaded from this website. 
+ENIR Uruguay 2018 and LAMP data from Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Nicaragua, Paraguay, Peru, and Puerto Rico surveys are also available, and can be downloaded from this [website](https://mmp.research.brown.edu/lamp/data). 
 
 **Where are we located?**
 
