@@ -3,8 +3,9 @@ classification: Article
 author: Kandel, William and Grace Kao
 pubDate: "2001"
 citation: >
-  "The Impact of Temporary Labor Migration on Mexican Student Outcomes."
-  International Migration Review 35(3): 1205-1231.
+  Kandel, W., & Kao, G. (2001). The impact of temporary labor migration on
+  Mexican children’s educational aspirations and performance. International
+  Migration Review, 35(4), 1205–1231.
 tags:
   - MMP
 ---
