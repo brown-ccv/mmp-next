@@ -1,11 +1,11 @@
 ---
 classification: Article
+author: Jewell, R. Todd and David J. Molina
+pubDate: "2009"
+citation: >
+  Jewell, R. T., & Molina, D. J. (2009). Mexican migration to the US: A
+  comparison of income and network effects. Eastern Economic Journal, 35(2),
+  144–159.
 tags:
   - MMP
-author: Jewell, R. Todd and David J. Molina
-pubDate: "2011"
-citation: >
-  Jewell, R. Todd and David J. Molina "Mexican Migration to the US: A Comparison
-  of Income and Network Effects." Eastern Economic Journal, vol. 35 no. 2
-  (2009): 144-159.
 ---
