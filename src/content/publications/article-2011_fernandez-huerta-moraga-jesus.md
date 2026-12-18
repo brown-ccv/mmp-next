@@ -1,9 +1,9 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: Fernandez-Huerta Moraga, Jesus
 pubDate: "2011"
-citation: 'Fernandez-Huerta Moraga, Jesus "New Evidence of Emigrant Selection."
-  The Review of Economics and Statistics, vol.  93 no. 1 (2011): 72-96.'
+citation: Fernandez-Huerta Moraga, J. (2011). New evidence of emigrant
+  selection. The Review of Economics and Statistics, 93(1), 72–96.
+tags:
+  - MMP
 ---
