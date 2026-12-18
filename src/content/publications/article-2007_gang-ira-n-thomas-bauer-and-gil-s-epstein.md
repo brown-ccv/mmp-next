@@ -1,13 +1,11 @@
 ---
 classification: Article
-tags:
-  - MMP
 author: |
   Gang, Ira N., Thomas Bauer and Gil. S Epstein
 pubDate: "2007"
-citation: >+
-  Gang, Ira N., Thomas Bauer and Gil. S Epstein 
-
-  "The Influence of Stocks and Flows on Migrants' Location Choices." Research in Labor Economics, vol. 26 (2007):199-229.
-
+citation: >
+  Gang, I. N., Bauer, T., & Epstein, G. S. (2007). The influence of stocks and
+  flows on migrants’ location choices. Research in Labor Economics, 26, 199–229.
+tags:
+  - MMP
 ---
